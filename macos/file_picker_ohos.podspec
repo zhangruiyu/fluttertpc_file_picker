@@ -3,7 +3,7 @@
 # Run `pod lib lint file_picker.podspec` to validate before publishing.
 #
 Pod::Spec.new do |s|
-  s.name             = 'file_picker'
+  s.name             = 'file_picker_ohos'
   s.version          = '0.0.1'
   s.summary          = 'A flutter plugin to show native file picker dialogs'
   s.description      = <<-DESC
